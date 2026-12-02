@@ -10855,7 +10855,7 @@
    "nights": 0,
    "po": "noora",
    "source": "hub",
-   "note": "",
+   "note": "HNY Standard villa upgrade (PO, 2 Dec 2026): to Alaya/Lumbini from a 3★ night = RM650/couple/night (+RM250 peak = RM900); from the standard villa night (Asa Bali/Sakaye/Maca) = RM380/couple/night (+RM250 peak = RM630). Peak is added on top of normal for all villas (Asa Bali 460+160, Alaya/Lumbini 650+250, Asterra 780+250). Asterra upgrade from the standard villa night: not confirmed yet.",
    "fx": [
     {
      "id": "MYR",
@@ -12027,9 +12027,9 @@
      "category": "Add on Dinner & Room Decoration",
      "label": "Intimate Dinner at Bale Udang",
      "per": "couple",
-     "cost": 224,
+     "cost": 228.5,
      "selling": 250,
-     "notes": null,
+     "notes": "1,000,000 IDR × 0.0002285 (PO 2 Dec 2026)",
      "includes": "Table Decoration at Floating Deck area with flower petals decoration; 3 Course Meals includes Appetizer, 2x Main Course, Cake & 2 Drinks; 1 Flower Bouquet",
      "price_lines": [
       "RM250/couple"
@@ -12107,9 +12107,9 @@
      "category": "Additional Honeymoon Dinner & Room Decoration",
      "label": "Intimate Dinner at Bale Udang",
      "per": "couple",
-     "cost": 224,
+     "cost": 228.5,
      "selling": 250,
-     "notes": null,
+     "notes": "1,000,000 IDR × 0.0002285 (PO 2 Dec 2026)",
      "includes": "Table Decoration at Floating Deck area with flower petals decoration; 3 Course Meals includes Appetizer, 2x Main Course, Cake & 2 Drinks; 1 Flower Bouquet",
      "price_lines": [
       "RM250/couple"
@@ -12389,7 +12389,7 @@
       "bali-honeymoon-standard": {
        "sur": 5,
        "amounts": [
-        "Add RM650/couple/night",
+        "Add RM650/couple/night (from 3★ night) · Add RM380/couple/night (from Asa Bali villa night)",
         "RM250/couple/night"
        ]
       },
