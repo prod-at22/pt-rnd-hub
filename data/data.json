@@ -10855,7 +10855,7 @@
    "nights": 0,
    "po": "noora",
    "source": "hub",
-   "note": "HNY Standard villa upgrade (PO, 2 Dec 2026): to Alaya/Lumbini from a 3★ night = RM650/couple/night (+RM250 peak = RM900); from the standard villa night (Asa Bali/Sakaye/Maca) = RM380/couple/night (+RM250 peak = RM630). Peak is added on top of normal for all villas (Asa Bali 460+160, Alaya/Lumbini 650+250, Asterra 780+250). Asterra upgrade from the standard villa night: not confirmed yet.",
+   "note": "HNY Standard villa upgrade (PO, 2 Dec 2026): to Alaya/Lumbini from a 3★ night = RM650/couple/night (+RM250 peak = RM900); from the standard villa night (Asa Bali/Sakaye/Maca) = RM380/couple/night (+RM250 peak = RM630). Peak is added on top of normal for all villas (Asa Bali 460+160, Alaya/Lumbini 650+250, Asterra 780+250). Asterra upgrade from the standard villa night: not confirmed yet. Late booking: RM50/booking bila <45 hari sebelum berlepas (2 Dec 2026).",
    "fx": [
     {
      "id": "MYR",
@@ -12165,6 +12165,15 @@
      "catalogs": {
       "bali-standard": 20
      }
+    },
+    {
+     "id": "dps-late",
+     "category": "Surcharge",
+     "label": "Late booking surcharge (<45 hari sebelum berlepas)",
+     "cost": 0,
+     "selling": 50,
+     "per": "booking",
+     "notes": "Dikenakan bila booking <45 hari sebelum berlepas (katalog v3; disahkan 2 Dec 2026). Caj ARBA, tiada kos supplier."
     }
    ],
    "catalogs": [
