@@ -171197,6 +171197,143 @@
      "label": "Yunnan 4 Wilayah › PO"
     }
    ]
+  },
+  {
+   "v": 139,
+   "at": "2026-12-03T06:19:34.622Z",
+   "by": "noora",
+   "note": "Published 9 changes",
+   "changes": [
+    {
+     "path": [
+      "destinations",
+      "KBV",
+      "packages",
+      "honeymoon",
+      "pricing",
+      "adult",
+      "2"
+     ],
+     "from": 1448.5,
+     "to": 1446.5,
+     "label": "Krabi › Krabi Honeymoon 4D3N › Adult catalog › @2 pax"
+    },
+    {
+     "path": [
+      "destinations",
+      "KBV",
+      "packages",
+      "honeymoon",
+      "pricing",
+      "adult",
+      "3"
+     ],
+     "from": 1449,
+     "to": 1447,
+     "label": "Krabi › Krabi Honeymoon 4D3N › Adult catalog › @3 pax"
+    },
+    {
+     "path": [
+      "destinations",
+      "KBV",
+      "packages",
+      "honeymoon",
+      "pricing",
+      "adult",
+      "4"
+     ],
+     "from": 1449,
+     "to": 1447,
+     "label": "Krabi › Krabi Honeymoon 4D3N › Adult catalog › @4 pax"
+    },
+    {
+     "path": [
+      "destinations",
+      "KBV",
+      "packages",
+      "honeymoon",
+      "pricing",
+      "adult",
+      "5"
+     ],
+     "from": 1449,
+     "to": 1447,
+     "label": "Krabi › Krabi Honeymoon 4D3N › Adult catalog › @5 pax"
+    },
+    {
+     "path": [
+      "destinations",
+      "KBV",
+      "packages",
+      "honeymoon",
+      "pricing",
+      "adult",
+      "6"
+     ],
+     "from": 1449,
+     "to": 1447,
+     "label": "Krabi › Krabi Honeymoon 4D3N › Adult catalog › @6 pax"
+    },
+    {
+     "path": [
+      "destinations",
+      "KBV",
+      "packages",
+      "honeymoon",
+      "pricing",
+      "adult",
+      "7"
+     ],
+     "from": 1449,
+     "to": 1447,
+     "label": "Krabi › Krabi Honeymoon 4D3N › Adult catalog › @7 pax"
+    },
+    {
+     "path": [
+      "destinations",
+      "KBV",
+      "packages",
+      "honeymoon",
+      "pricing",
+      "adult",
+      "8"
+     ],
+     "from": 1449,
+     "to": 1447,
+     "label": "Krabi › Krabi Honeymoon 4D3N › Adult catalog › @8 pax"
+    },
+    {
+     "path": [
+      "destinations",
+      "KBV",
+      "packages",
+      "honeymoon",
+      "pricing",
+      "adult",
+      "9"
+     ],
+     "from": 1449,
+     "to": 1447,
+     "label": "Krabi › Krabi Honeymoon 4D3N › Adult catalog › @9 pax"
+    },
+    {
+     "path": [
+      "destinations",
+      "KBV",
+      "packages",
+      "honeymoon",
+      "pricing",
+      "adult",
+      "10"
+     ],
+     "from": 1449,
+     "to": 1447,
+     "label": "Krabi › Krabi Honeymoon 4D3N › Adult catalog › @10 pax"
+    }
+   ],
+   "catalogs": [
+    "Catalog krabi-honeymoon: prices from v139"
+   ]
   }
  ]
 }
