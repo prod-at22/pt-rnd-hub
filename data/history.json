@@ -171165,6 +171165,38 @@
     "Catalog maldives-standard: add-ons from v137",
     "Catalog maldives-water-villa: add-ons from v137"
    ]
+  },
+  {
+   "v": 138,
+   "at": "2026-12-03T02:49:56.026Z",
+   "by": "amirul",
+   "note": "PO changed on the Users page",
+   "summary": [
+    "Yunnan 3 Wilayah › PO: Amirul → fyka",
+    "Yunnan 4 Wilayah › PO: Amirul → fyka"
+   ],
+   "changes": [
+    {
+     "path": [
+      "destinations",
+      "KMGDL",
+      "po"
+     ],
+     "from": "Amirul",
+     "to": "fyka",
+     "label": "Yunnan 3 Wilayah › PO"
+    },
+    {
+     "path": [
+      "destinations",
+      "KMGDLS",
+      "po"
+     ],
+     "from": "Amirul",
+     "to": "fyka",
+     "label": "Yunnan 4 Wilayah › PO"
+    }
+   ]
   }
  ]
 }

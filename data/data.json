@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "version": 137,
- "updatedAt": "2026-11-23T03:21:47.497Z",
- "updatedBy": "acap",
+ "version": 138,
+ "updatedAt": "2026-12-03T02:49:56.026Z",
+ "updatedBy": "amirul",
  "settings": {
   "marginWarnPct": 0.15,
   "marginDangerPct": 0.05,
@@ -29150,7 +29150,7 @@
    "country": "China",
    "duration": "6D5N",
    "nights": 5,
-   "po": "Amirul",
+   "po": "fyka",
    "source": "hub",
    "note": "Kos = Tourdechina CR 3W 7D5N (Oct 2025 – Dec 2026, TO Contract Rate): tour fare RMB 6,800 / 4,900 / 4,250 / 3,300 (2–3 / 4–5 / 6–9 / 10–14 pax; 15–30 = kadar 10–14) × FX live; tipping RMB30 × 6 hari (PO 10 Oct 2026; CR tulis 7 hari). CWB 100 %, CNB 80 % tour fare (CR). Costing 2–30 pax; harga 15–30 ikut pola 4W (−RM100 setiap band, PO 14 Oct 2026).",
    "fx": [
@@ -29709,7 +29709,7 @@
    "country": "China",
    "duration": "7D6N",
    "nights": 6,
-   "po": "Amirul",
+   "po": "fyka",
    "source": "hub",
    "note": "Kos = Tourdechina CR 4W 8D6N (Oct 2025 – Dec 2026, TO Contract Rate): tour fare RMB 8,000 / 5,800 / 5,200 / 4,400 (2–3 / 4–5 / 6–9 / 10–14 pax; 15–30 = kadar 10–14) × FX live (dulu MYR tetap 0.58); tipping RMB30 × 7 hari (CR). CWB 100 %, CNB 80 % tour fare (CR). Costing 2–30 pax.",
    "fx": [
