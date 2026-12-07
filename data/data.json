@@ -881,11 +881,11 @@
     {
      "id": "sel-p19",
      "category": "Activity",
-     "label": "Snowyland (Vivaldi entrance)",
-     "cost": 114,
+     "label": "Snowyland @ Vivaldi Ski Park (winter season)",
+     "cost": 121.6,
      "selling": 180,
      "per": "pax",
-     "notes": "Sono Vivaldi Park 26/27 winter rate (1 Dec 2026 - 1 Mar 2027): Snowyland full day 38,000 KRW weekend (35,000 weekday), gondola included; costed at weekend rate"
+     "notes": "Vivaldi CR 26/27 winter: Snowyland weekday 35,000 KRW (~RM112) / weekend 38,000 KRW (~RM121.6 at 0.0032), gondola included. Costed at weekend rate. ARBA price RM180/pax flat (no weekday/weekend split) - PO 7 Dec 2026."
     },
     {
      "id": "sel-p20",
@@ -1214,7 +1214,7 @@
     {
      "id": "sel-k005",
      "category": "Additional Activities",
-     "label": "Hanbok Rental at Gyeongbok Palace",
+     "label": "Hanbok Rental @ Gyeongbok Palace",
      "per": "",
      "cost": null,
      "selling": null,
@@ -1272,7 +1272,7 @@
     {
      "id": "sel-k008",
      "category": "Additional Activities",
-     "label": "Snowyland",
+     "label": "Snowyland @ Vivaldi Ski Park (winter season)",
      "per": "",
      "cost": null,
      "selling": null,
@@ -1331,6 +1331,33 @@
      "notes": "ASSUMED KRW62,500/pax per trip × 0.0032 (PO 26 Nov 2026) until ATK confirms. Travel overlapping 5–14 Feb · 29 Apr–5 May · 3–8 Aug · 1–11 Oct · 21–31 Dec 2027. Selling = cost (pass-through) until PO sets a price; ARBA's own peak surcharge per night still applies.",
      "per": "pax",
      "selling": 200
+    },
+    {
+     "category": "Activity",
+     "cost": 259.2,
+     "id": "sel-p48",
+     "label": "Ski full set @ Vivaldi Ski Park (winter season)",
+     "notes": "Vivaldi CR: 44,000 KRW (top + bottom + helmet) + 37,000 KRW (moving walk + ski boots + ski poles) = 81,000 KRW x 0.0032 = RM259.2. ARBA price RM320/pax - PO 7 Dec 2026.",
+     "per": "pax",
+     "selling": 320
+    },
+    {
+     "catalogs": {
+      "seoul-basic": 9,
+      "seoul-standard": 7
+     },
+     "category": "Additional Activities",
+     "cost": null,
+     "excludes": "Gloves, ski goggle rental, personal expenses, tour guide. Equipment rental on-site: goggles ~10,000 KRW, gloves ~15,000 KRW",
+     "id": "sel-k011",
+     "includes": "Ski poles, ski boots, helmet, ski suit, carpet lift access",
+     "label": "Ski @ Vivaldi Ski Park (winter season)",
+     "notes": null,
+     "per": "",
+     "price_lines": [
+      "RM320/person"
+     ],
+     "selling": null
     }
    ],
    "catalogs": [
@@ -2123,7 +2150,7 @@
     {
      "id": "seljju-k001",
      "category": "Additional Activities",
-     "label": "Hanbok Rental at Gyeongbok Palace",
+     "label": "Hanbok Rental @ Gyeongbok Palace",
      "per": "",
      "cost": null,
      "selling": null,
