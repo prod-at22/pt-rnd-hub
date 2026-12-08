@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "version": 139,
- "updatedAt": "2026-12-03T06:19:34.622Z",
- "updatedBy": "noora",
+ "version": 140,
+ "updatedAt": "2026-12-08T02:56:03.489Z",
+ "updatedBy": "husni",
  "settings": {
   "marginWarnPct": 0.15,
   "marginDangerPct": 0.05,
@@ -30318,7 +30318,7 @@
    "country": "China",
    "duration": "5D4N",
    "nights": 4,
-   "po": "acap",
+   "po": "fyka",
    "source": "hub",
    "note": "",
    "fx": [

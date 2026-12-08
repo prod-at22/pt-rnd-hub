@@ -171334,6 +171334,27 @@
    "catalogs": [
     "Catalog krabi-honeymoon: prices from v139"
    ]
+  },
+  {
+   "v": 140,
+   "at": "2026-12-08T02:56:03.489Z",
+   "by": "husni",
+   "note": "PO changed on the Users page",
+   "summary": [
+    "Beijing › PO: acap → fyka"
+   ],
+   "changes": [
+    {
+     "path": [
+      "destinations",
+      "PEK",
+      "po"
+     ],
+     "from": "acap",
+     "to": "fyka",
+     "label": "Beijing › PO"
+    }
+   ]
   }
  ]
 }
