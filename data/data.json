@@ -32576,7 +32576,7 @@
    "nights": 3,
    "po": "noora",
    "source": "hub",
-   "note": "Cost = selected hotel's KTT rate (THB) × FX, flat per pax. Basic (bud) = KTT Package B (4 Islands + Hong Island); Standard·Emerald (stdA) = Package A; Standard·Phi Phi (stdC) = Package C. KTT CR 2027 (loaded 8 Dec 2026): Normal = Low Season 1 May–31 Oct 2027; High = High Season 11 Jan–30 Apr 2027 at the HIGHEST rate in the range (lower rates not used: Silver Orchid & Apasari from 1 Mar; Blue Tara, Aonang Buri, Bluesotel Krabi, Bluesotel SMART, Krabi Heritage from 21 Mar). Krabi Chada & Chada Thai Village HS valid only from 21 Jan 2027 (11–20 Jan: ask KTT). No CR for 1 Nov 2026–10 Jan 2027. Honeymoon (hnyA/hnyC) still on the 2026 Honeymoon CR; the 6 hotels new in 2027 (Andaman Pearl, Aonang Viva, The Phu Beach, Navinda, Chada Thai Village, Krabi La Playa) have no Honeymoon rate yet. Halal hotels per CR: Andaman Pearl, Aonang Silver Orchid, Aonang Princeville. Ananta Burin removed (not in 2027 CR). Hotel tier adds the catalog upgrade (4★ RM250/pax; Honeymoon RM450/couple). Day 3 Phi Phi sells +RM100/pax (catalog). Costing 2–10 pax (= catalog).",
+   "note": "Cost = selected hotel's KTT rate (THB) × FX, flat per pax. Basic (bud) = KTT Package B (4 Islands + Hong Island); Standard·Emerald (stdA) = Package A; Standard·Phi Phi (stdC) = Package C; Honeymoon·Emerald (hnyA) = Honeymoon Package A; Honeymoon·Phi Phi (hnyC) = Honeymoon Package C (Honeymoon Package B / Hong Island has no variant — not costed). KTT CR 2027 (Standard loaded 8 Dec 2026; Honeymoon loaded 8 Dec 2026): Normal = Low Season 1 May–31 Oct 2027; High = High Season at the HIGHEST rate across 11 Jan–30 Apr 2027 (Honeymoon also checked vs 1 Nov–20 Dec 2027, all lower or equal). Lower HS rates not used: Silver Orchid & Apasari from 1 Mar; Blue Tara, Aonang Buri, Bluesotel Krabi, Bluesotel SMART, Krabi Heritage from 21 Mar; Honeymoon Nov–Dec 2027 is cheaper for several hotels. Krabi Chada & Chada Thai Village HS valid only from 21 Jan 2027 (11–20 Jan: ask KTT). No CR for 1 Nov 2026–10 Jan 2027 or 21 Dec 2027 onward; Standard A/B/C has no Nov–Dec 2027 CR yet. Halal hotels per CR: Andaman Pearl, Aonang Silver Orchid, Aonang Princeville. Ananta Burin removed (not in 2027 CR). Hotel tier adds the catalog upgrade (4★ RM250/pax; Honeymoon RM450/couple). Day 3 Phi Phi sells +RM100/pax (catalog). Costing 2–10 pax (= catalog).",
    "options": [
     {
      "id": "hotel",
@@ -32822,6 +32822,38 @@
     },
     {
      "fx": "THB",
+     "group": "Andaman Pearl Resort",
+     "id": "andaman-pearl-resort|Normal|hnyA",
+     "label": "Andaman Pearl Resort · Normal · Honeymoon · Emerald",
+     "unit": "THB/pax",
+     "value": 6900
+    },
+    {
+     "fx": "THB",
+     "group": "Andaman Pearl Resort",
+     "id": "andaman-pearl-resort|Normal|hnyC",
+     "label": "Andaman Pearl Resort · Normal · Honeymoon · Phi Phi",
+     "unit": "THB/pax",
+     "value": 7000
+    },
+    {
+     "fx": "THB",
+     "group": "Andaman Pearl Resort",
+     "id": "andaman-pearl-resort|High|hnyA",
+     "label": "Andaman Pearl Resort · High · Honeymoon · Emerald",
+     "unit": "THB/pax",
+     "value": 8100
+    },
+    {
+     "fx": "THB",
+     "group": "Andaman Pearl Resort",
+     "id": "andaman-pearl-resort|High|hnyC",
+     "label": "Andaman Pearl Resort · High · Honeymoon · Phi Phi",
+     "unit": "THB/pax",
+     "value": 8100
+    },
+    {
+     "fx": "THB",
      "group": "Aonang Silver Orchid Resort",
      "id": "aonang-silver-orchid-resort|Normal|bud",
      "label": "Aonang Silver Orchid Resort · Normal · Budget",
@@ -32843,22 +32875,6 @@
      "label": "Aonang Silver Orchid Resort · Normal · Standard · Phi Phi",
      "unit": "THB/pax",
      "value": 6100
-    },
-    {
-     "fx": "THB",
-     "group": "Aonang Silver Orchid Resort",
-     "id": "aonang-silver-orchid-resort|Normal|hnyA",
-     "label": "Aonang Silver Orchid Resort · Normal · Honeymoon · Emerald",
-     "unit": "THB/pax",
-     "value": 7300
-    },
-    {
-     "fx": "THB",
-     "group": "Aonang Silver Orchid Resort",
-     "id": "aonang-silver-orchid-resort|Normal|hnyC",
-     "label": "Aonang Silver Orchid Resort · Normal · Honeymoon · Phi Phi",
-     "unit": "THB/pax",
-     "value": 7500
     },
     {
      "fx": "THB",
@@ -32887,10 +32903,26 @@
     {
      "fx": "THB",
      "group": "Aonang Silver Orchid Resort",
+     "id": "aonang-silver-orchid-resort|Normal|hnyA",
+     "label": "Aonang Silver Orchid Resort · Normal · Honeymoon · Emerald",
+     "unit": "THB/pax",
+     "value": 6900
+    },
+    {
+     "fx": "THB",
+     "group": "Aonang Silver Orchid Resort",
+     "id": "aonang-silver-orchid-resort|Normal|hnyC",
+     "label": "Aonang Silver Orchid Resort · Normal · Honeymoon · Phi Phi",
+     "unit": "THB/pax",
+     "value": 7000
+    },
+    {
+     "fx": "THB",
+     "group": "Aonang Silver Orchid Resort",
      "id": "aonang-silver-orchid-resort|High|hnyA",
      "label": "Aonang Silver Orchid Resort · High · Honeymoon · Emerald",
      "unit": "THB/pax",
-     "value": 7300
+     "value": 9100
     },
     {
      "fx": "THB",
@@ -32898,7 +32930,7 @@
      "id": "aonang-silver-orchid-resort|High|hnyC",
      "label": "Aonang Silver Orchid Resort · High · Honeymoon · Phi Phi",
      "unit": "THB/pax",
-     "value": 7500
+     "value": 9200
     },
     {
      "fx": "THB",
@@ -32950,6 +32982,38 @@
     },
     {
      "fx": "THB",
+     "group": "Aonang Viva Resort",
+     "id": "aonang-viva-resort|Normal|hnyA",
+     "label": "Aonang Viva Resort · Normal · Honeymoon · Emerald",
+     "unit": "THB/pax",
+     "value": 6900
+    },
+    {
+     "fx": "THB",
+     "group": "Aonang Viva Resort",
+     "id": "aonang-viva-resort|Normal|hnyC",
+     "label": "Aonang Viva Resort · Normal · Honeymoon · Phi Phi",
+     "unit": "THB/pax",
+     "value": 7000
+    },
+    {
+     "fx": "THB",
+     "group": "Aonang Viva Resort",
+     "id": "aonang-viva-resort|High|hnyA",
+     "label": "Aonang Viva Resort · High · Honeymoon · Emerald",
+     "unit": "THB/pax",
+     "value": 9100
+    },
+    {
+     "fx": "THB",
+     "group": "Aonang Viva Resort",
+     "id": "aonang-viva-resort|High|hnyC",
+     "label": "Aonang Viva Resort · High · Honeymoon · Phi Phi",
+     "unit": "THB/pax",
+     "value": 9200
+    },
+    {
+     "fx": "THB",
      "group": "The Phu Beach Hotel",
      "id": "the-phu-beach-hotel|Normal|bud",
      "label": "The Phu Beach Hotel · Normal · Budget",
@@ -32998,6 +33062,38 @@
     },
     {
      "fx": "THB",
+     "group": "The Phu Beach Hotel",
+     "id": "the-phu-beach-hotel|Normal|hnyA",
+     "label": "The Phu Beach Hotel · Normal · Honeymoon · Emerald",
+     "unit": "THB/pax",
+     "value": 7400
+    },
+    {
+     "fx": "THB",
+     "group": "The Phu Beach Hotel",
+     "id": "the-phu-beach-hotel|Normal|hnyC",
+     "label": "The Phu Beach Hotel · Normal · Honeymoon · Phi Phi",
+     "unit": "THB/pax",
+     "value": 7400
+    },
+    {
+     "fx": "THB",
+     "group": "The Phu Beach Hotel",
+     "id": "the-phu-beach-hotel|High|hnyA",
+     "label": "The Phu Beach Hotel · High · Honeymoon · Emerald",
+     "unit": "THB/pax",
+     "value": 9000
+    },
+    {
+     "fx": "THB",
+     "group": "The Phu Beach Hotel",
+     "id": "the-phu-beach-hotel|High|hnyC",
+     "label": "The Phu Beach Hotel · High · Honeymoon · Phi Phi",
+     "unit": "THB/pax",
+     "value": 9000
+    },
+    {
+     "fx": "THB",
      "group": "Apasari Resort",
      "id": "apasari-resort|Normal|bud",
      "label": "Apasari Resort · Normal · Budget",
@@ -33019,22 +33115,6 @@
      "label": "Apasari Resort · Normal · Standard · Phi Phi",
      "unit": "THB/pax",
      "value": 6500
-    },
-    {
-     "fx": "THB",
-     "group": "Apasari Resort",
-     "id": "apasari-resort|Normal|hnyA",
-     "label": "Apasari Resort · Normal · Honeymoon · Emerald",
-     "unit": "THB/pax",
-     "value": 7400
-    },
-    {
-     "fx": "THB",
-     "group": "Apasari Resort",
-     "id": "apasari-resort|Normal|hnyC",
-     "label": "Apasari Resort · Normal · Honeymoon · Phi Phi",
-     "unit": "THB/pax",
-     "value": 7500
     },
     {
      "fx": "THB",
@@ -33063,10 +33143,26 @@
     {
      "fx": "THB",
      "group": "Apasari Resort",
+     "id": "apasari-resort|Normal|hnyA",
+     "label": "Apasari Resort · Normal · Honeymoon · Emerald",
+     "unit": "THB/pax",
+     "value": 7400
+    },
+    {
+     "fx": "THB",
+     "group": "Apasari Resort",
+     "id": "apasari-resort|Normal|hnyC",
+     "label": "Apasari Resort · Normal · Honeymoon · Phi Phi",
+     "unit": "THB/pax",
+     "value": 7400
+    },
+    {
+     "fx": "THB",
+     "group": "Apasari Resort",
      "id": "apasari-resort|High|hnyA",
      "label": "Apasari Resort · High · Honeymoon · Emerald",
      "unit": "THB/pax",
-     "value": 7400
+     "value": 9300
     },
     {
      "fx": "THB",
@@ -33074,7 +33170,7 @@
      "id": "apasari-resort|High|hnyC",
      "label": "Apasari Resort · High · Honeymoon · Phi Phi",
      "unit": "THB/pax",
-     "value": 7500
+     "value": 9300
     },
     {
      "fx": "THB",
@@ -33103,22 +33199,6 @@
     {
      "fx": "THB",
      "group": "Krabi Chada Resort",
-     "id": "krabi-cha-da-resort|Normal|hnyA",
-     "label": "Krabi Chada Resort · Normal · Honeymoon · Emerald",
-     "unit": "THB/pax",
-     "value": 7400
-    },
-    {
-     "fx": "THB",
-     "group": "Krabi Chada Resort",
-     "id": "krabi-cha-da-resort|Normal|hnyC",
-     "label": "Krabi Chada Resort · Normal · Honeymoon · Phi Phi",
-     "unit": "THB/pax",
-     "value": 7500
-    },
-    {
-     "fx": "THB",
-     "group": "Krabi Chada Resort",
      "id": "krabi-cha-da-resort|High|bud",
      "label": "Krabi Chada Resort · High · Budget",
      "unit": "THB/pax",
@@ -33143,10 +33223,26 @@
     {
      "fx": "THB",
      "group": "Krabi Chada Resort",
+     "id": "krabi-cha-da-resort|Normal|hnyA",
+     "label": "Krabi Chada Resort · Normal · Honeymoon · Emerald",
+     "unit": "THB/pax",
+     "value": 7700
+    },
+    {
+     "fx": "THB",
+     "group": "Krabi Chada Resort",
+     "id": "krabi-cha-da-resort|Normal|hnyC",
+     "label": "Krabi Chada Resort · Normal · Honeymoon · Phi Phi",
+     "unit": "THB/pax",
+     "value": 7700
+    },
+    {
+     "fx": "THB",
+     "group": "Krabi Chada Resort",
      "id": "krabi-cha-da-resort|High|hnyA",
      "label": "Krabi Chada Resort · High · Honeymoon · Emerald",
      "unit": "THB/pax",
-     "value": 7400
+     "value": 9100
     },
     {
      "fx": "THB",
@@ -33154,7 +33250,7 @@
      "id": "krabi-cha-da-resort|High|hnyC",
      "label": "Krabi Chada Resort · High · Honeymoon · Phi Phi",
      "unit": "THB/pax",
-     "value": 7500
+     "value": 9200
     },
     {
      "fx": "THB",
@@ -33206,6 +33302,38 @@
     },
     {
      "fx": "THB",
+     "group": "Navinda Krabi Resort",
+     "id": "navinda-krabi-resort|Normal|hnyA",
+     "label": "Navinda Krabi Resort · Normal · Honeymoon · Emerald",
+     "unit": "THB/pax",
+     "value": 8100
+    },
+    {
+     "fx": "THB",
+     "group": "Navinda Krabi Resort",
+     "id": "navinda-krabi-resort|Normal|hnyC",
+     "label": "Navinda Krabi Resort · Normal · Honeymoon · Phi Phi",
+     "unit": "THB/pax",
+     "value": 8200
+    },
+    {
+     "fx": "THB",
+     "group": "Navinda Krabi Resort",
+     "id": "navinda-krabi-resort|High|hnyA",
+     "label": "Navinda Krabi Resort · High · Honeymoon · Emerald",
+     "unit": "THB/pax",
+     "value": 10000
+    },
+    {
+     "fx": "THB",
+     "group": "Navinda Krabi Resort",
+     "id": "navinda-krabi-resort|High|hnyC",
+     "label": "Navinda Krabi Resort · High · Honeymoon · Phi Phi",
+     "unit": "THB/pax",
+     "value": 10100
+    },
+    {
+     "fx": "THB",
      "group": "Chada Thai Village Resort",
      "id": "chada-thai-village-resort|Normal|bud",
      "label": "Chada Thai Village Resort · Normal · Budget",
@@ -33254,6 +33382,38 @@
     },
     {
      "fx": "THB",
+     "group": "Chada Thai Village Resort",
+     "id": "chada-thai-village-resort|Normal|hnyA",
+     "label": "Chada Thai Village Resort · Normal · Honeymoon · Emerald",
+     "unit": "THB/pax",
+     "value": 8100
+    },
+    {
+     "fx": "THB",
+     "group": "Chada Thai Village Resort",
+     "id": "chada-thai-village-resort|Normal|hnyC",
+     "label": "Chada Thai Village Resort · Normal · Honeymoon · Phi Phi",
+     "unit": "THB/pax",
+     "value": 8200
+    },
+    {
+     "fx": "THB",
+     "group": "Chada Thai Village Resort",
+     "id": "chada-thai-village-resort|High|hnyA",
+     "label": "Chada Thai Village Resort · High · Honeymoon · Emerald",
+     "unit": "THB/pax",
+     "value": 10000
+    },
+    {
+     "fx": "THB",
+     "group": "Chada Thai Village Resort",
+     "id": "chada-thai-village-resort|High|hnyC",
+     "label": "Chada Thai Village Resort · High · Honeymoon · Phi Phi",
+     "unit": "THB/pax",
+     "value": 10100
+    },
+    {
+     "fx": "THB",
      "group": "Blue Tara Resort",
      "id": "blue-tara-resort|Normal|bud",
      "label": "Blue Tara Resort · Normal · Budget",
@@ -33275,22 +33435,6 @@
      "label": "Blue Tara Resort · Normal · Standard · Phi Phi",
      "unit": "THB/pax",
      "value": 6700
-    },
-    {
-     "fx": "THB",
-     "group": "Blue Tara Resort",
-     "id": "blue-tara-resort|Normal|hnyA",
-     "label": "Blue Tara Resort · Normal · Honeymoon · Emerald",
-     "unit": "THB/pax",
-     "value": 7400
-    },
-    {
-     "fx": "THB",
-     "group": "Blue Tara Resort",
-     "id": "blue-tara-resort|Normal|hnyC",
-     "label": "Blue Tara Resort · Normal · Honeymoon · Phi Phi",
-     "unit": "THB/pax",
-     "value": 7500
     },
     {
      "fx": "THB",
@@ -33319,10 +33463,26 @@
     {
      "fx": "THB",
      "group": "Blue Tara Resort",
+     "id": "blue-tara-resort|Normal|hnyA",
+     "label": "Blue Tara Resort · Normal · Honeymoon · Emerald",
+     "unit": "THB/pax",
+     "value": 7500
+    },
+    {
+     "fx": "THB",
+     "group": "Blue Tara Resort",
+     "id": "blue-tara-resort|Normal|hnyC",
+     "label": "Blue Tara Resort · Normal · Honeymoon · Phi Phi",
+     "unit": "THB/pax",
+     "value": 7600
+    },
+    {
+     "fx": "THB",
+     "group": "Blue Tara Resort",
      "id": "blue-tara-resort|High|hnyA",
      "label": "Blue Tara Resort · High · Honeymoon · Emerald",
      "unit": "THB/pax",
-     "value": 7400
+     "value": 11100
     },
     {
      "fx": "THB",
@@ -33330,7 +33490,7 @@
      "id": "blue-tara-resort|High|hnyC",
      "label": "Blue Tara Resort · High · Honeymoon · Phi Phi",
      "unit": "THB/pax",
-     "value": 7500
+     "value": 11100
     },
     {
      "fx": "THB",
@@ -33359,22 +33519,6 @@
     {
      "fx": "THB",
      "group": "Aonang Buri Resort",
-     "id": "aonang-buri-resort|Normal|hnyA",
-     "label": "Aonang Buri Resort · Normal · Honeymoon · Emerald",
-     "unit": "THB/pax",
-     "value": 7400
-    },
-    {
-     "fx": "THB",
-     "group": "Aonang Buri Resort",
-     "id": "aonang-buri-resort|Normal|hnyC",
-     "label": "Aonang Buri Resort · Normal · Honeymoon · Phi Phi",
-     "unit": "THB/pax",
-     "value": 7900
-    },
-    {
-     "fx": "THB",
-     "group": "Aonang Buri Resort",
      "id": "aonang-buri-resort|High|bud",
      "label": "Aonang Buri Resort · High · Budget",
      "unit": "THB/pax",
@@ -33399,10 +33543,26 @@
     {
      "fx": "THB",
      "group": "Aonang Buri Resort",
+     "id": "aonang-buri-resort|Normal|hnyA",
+     "label": "Aonang Buri Resort · Normal · Honeymoon · Emerald",
+     "unit": "THB/pax",
+     "value": 7800
+    },
+    {
+     "fx": "THB",
+     "group": "Aonang Buri Resort",
+     "id": "aonang-buri-resort|Normal|hnyC",
+     "label": "Aonang Buri Resort · Normal · Honeymoon · Phi Phi",
+     "unit": "THB/pax",
+     "value": 7900
+    },
+    {
+     "fx": "THB",
+     "group": "Aonang Buri Resort",
      "id": "aonang-buri-resort|High|hnyA",
      "label": "Aonang Buri Resort · High · Honeymoon · Emerald",
      "unit": "THB/pax",
-     "value": 7400
+     "value": 11800
     },
     {
      "fx": "THB",
@@ -33410,7 +33570,7 @@
      "id": "aonang-buri-resort|High|hnyC",
      "label": "Aonang Buri Resort · High · Honeymoon · Phi Phi",
      "unit": "THB/pax",
-     "value": 7900
+     "value": 11900
     },
     {
      "fx": "THB",
@@ -33439,22 +33599,6 @@
     {
      "fx": "THB",
      "group": "AVA Sea Aonang Resort",
-     "id": "ava-sea-aonang-resort|Normal|hnyA",
-     "label": "AVA Sea Aonang Resort · Normal · Honeymoon · Emerald",
-     "unit": "THB/pax",
-     "value": 7900
-    },
-    {
-     "fx": "THB",
-     "group": "AVA Sea Aonang Resort",
-     "id": "ava-sea-aonang-resort|Normal|hnyC",
-     "label": "AVA Sea Aonang Resort · Normal · Honeymoon · Phi Phi",
-     "unit": "THB/pax",
-     "value": 7900
-    },
-    {
-     "fx": "THB",
-     "group": "AVA Sea Aonang Resort",
      "id": "ava-sea-aonang-resort|High|bud",
      "label": "AVA Sea Aonang Resort · High · Budget",
      "unit": "THB/pax",
@@ -33479,10 +33623,26 @@
     {
      "fx": "THB",
      "group": "AVA Sea Aonang Resort",
+     "id": "ava-sea-aonang-resort|Normal|hnyA",
+     "label": "AVA Sea Aonang Resort · Normal · Honeymoon · Emerald",
+     "unit": "THB/pax",
+     "value": 8400
+    },
+    {
+     "fx": "THB",
+     "group": "AVA Sea Aonang Resort",
+     "id": "ava-sea-aonang-resort|Normal|hnyC",
+     "label": "AVA Sea Aonang Resort · Normal · Honeymoon · Phi Phi",
+     "unit": "THB/pax",
+     "value": 8500
+    },
+    {
+     "fx": "THB",
+     "group": "AVA Sea Aonang Resort",
      "id": "ava-sea-aonang-resort|High|hnyA",
      "label": "AVA Sea Aonang Resort · High · Honeymoon · Emerald",
      "unit": "THB/pax",
-     "value": 7900
+     "value": 10500
     },
     {
      "fx": "THB",
@@ -33490,7 +33650,7 @@
      "id": "ava-sea-aonang-resort|High|hnyC",
      "label": "AVA Sea Aonang Resort · High · Honeymoon · Phi Phi",
      "unit": "THB/pax",
-     "value": 7900
+     "value": 10500
     },
     {
      "fx": "THB",
@@ -33519,22 +33679,6 @@
     {
      "fx": "THB",
      "group": "Aonang Princeville Resort",
-     "id": "aonang-princeville-resort|Normal|hnyA",
-     "label": "Aonang Princeville Resort · Normal · Honeymoon · Emerald",
-     "unit": "THB/pax",
-     "value": 10000
-    },
-    {
-     "fx": "THB",
-     "group": "Aonang Princeville Resort",
-     "id": "aonang-princeville-resort|Normal|hnyC",
-     "label": "Aonang Princeville Resort · Normal · Honeymoon · Phi Phi",
-     "unit": "THB/pax",
-     "value": 10100
-    },
-    {
-     "fx": "THB",
-     "group": "Aonang Princeville Resort",
      "id": "aonang-princeville-resort|High|bud",
      "label": "Aonang Princeville Resort · High · Budget",
      "unit": "THB/pax",
@@ -33559,10 +33703,26 @@
     {
      "fx": "THB",
      "group": "Aonang Princeville Resort",
+     "id": "aonang-princeville-resort|Normal|hnyA",
+     "label": "Aonang Princeville Resort · Normal · Honeymoon · Emerald",
+     "unit": "THB/pax",
+     "value": 9900
+    },
+    {
+     "fx": "THB",
+     "group": "Aonang Princeville Resort",
+     "id": "aonang-princeville-resort|Normal|hnyC",
+     "label": "Aonang Princeville Resort · Normal · Honeymoon · Phi Phi",
+     "unit": "THB/pax",
+     "value": 10000
+    },
+    {
+     "fx": "THB",
+     "group": "Aonang Princeville Resort",
      "id": "aonang-princeville-resort|High|hnyA",
      "label": "Aonang Princeville Resort · High · Honeymoon · Emerald",
      "unit": "THB/pax",
-     "value": 10000
+     "value": 11500
     },
     {
      "fx": "THB",
@@ -33570,7 +33730,7 @@
      "id": "aonang-princeville-resort|High|hnyC",
      "label": "Aonang Princeville Resort · High · Honeymoon · Phi Phi",
      "unit": "THB/pax",
-     "value": 10100
+     "value": 11600
     },
     {
      "fx": "THB",
@@ -33599,22 +33759,6 @@
     {
      "fx": "THB",
      "group": "Bluesotel Krabi Hotel",
-     "id": "bluesotel-krabi-hotel|Normal|hnyA",
-     "label": "Bluesotel Krabi Hotel · Normal · Honeymoon · Emerald",
-     "unit": "THB/pax",
-     "value": 8300
-    },
-    {
-     "fx": "THB",
-     "group": "Bluesotel Krabi Hotel",
-     "id": "bluesotel-krabi-hotel|Normal|hnyC",
-     "label": "Bluesotel Krabi Hotel · Normal · Honeymoon · Phi Phi",
-     "unit": "THB/pax",
-     "value": 8300
-    },
-    {
-     "fx": "THB",
-     "group": "Bluesotel Krabi Hotel",
      "id": "bluesotel-krabi-hotel|High|bud",
      "label": "Bluesotel Krabi Hotel · High · Budget",
      "unit": "THB/pax",
@@ -33639,10 +33783,26 @@
     {
      "fx": "THB",
      "group": "Bluesotel Krabi Hotel",
+     "id": "bluesotel-krabi-hotel|Normal|hnyA",
+     "label": "Bluesotel Krabi Hotel · Normal · Honeymoon · Emerald",
+     "unit": "THB/pax",
+     "value": 8100
+    },
+    {
+     "fx": "THB",
+     "group": "Bluesotel Krabi Hotel",
+     "id": "bluesotel-krabi-hotel|Normal|hnyC",
+     "label": "Bluesotel Krabi Hotel · Normal · Honeymoon · Phi Phi",
+     "unit": "THB/pax",
+     "value": 8200
+    },
+    {
+     "fx": "THB",
+     "group": "Bluesotel Krabi Hotel",
      "id": "bluesotel-krabi-hotel|High|hnyA",
      "label": "Bluesotel Krabi Hotel · High · Honeymoon · Emerald",
      "unit": "THB/pax",
-     "value": 8300
+     "value": 11700
     },
     {
      "fx": "THB",
@@ -33650,7 +33810,7 @@
      "id": "bluesotel-krabi-hotel|High|hnyC",
      "label": "Bluesotel Krabi Hotel · High · Honeymoon · Phi Phi",
      "unit": "THB/pax",
-     "value": 8300
+     "value": 11700
     },
     {
      "fx": "THB",
@@ -33702,6 +33862,38 @@
     },
     {
      "fx": "THB",
+     "group": "Krabi La Playa Resort",
+     "id": "krabi-la-playa-resort|Normal|hnyA",
+     "label": "Krabi La Playa Resort · Normal · Honeymoon · Emerald",
+     "unit": "THB/pax",
+     "value": 9800
+    },
+    {
+     "fx": "THB",
+     "group": "Krabi La Playa Resort",
+     "id": "krabi-la-playa-resort|Normal|hnyC",
+     "label": "Krabi La Playa Resort · Normal · Honeymoon · Phi Phi",
+     "unit": "THB/pax",
+     "value": 9800
+    },
+    {
+     "fx": "THB",
+     "group": "Krabi La Playa Resort",
+     "id": "krabi-la-playa-resort|High|hnyA",
+     "label": "Krabi La Playa Resort · High · Honeymoon · Emerald",
+     "unit": "THB/pax",
+     "value": 12100
+    },
+    {
+     "fx": "THB",
+     "group": "Krabi La Playa Resort",
+     "id": "krabi-la-playa-resort|High|hnyC",
+     "label": "Krabi La Playa Resort · High · Honeymoon · Phi Phi",
+     "unit": "THB/pax",
+     "value": 12200
+    },
+    {
+     "fx": "THB",
      "group": "Bluesotel SMART Hotel",
      "id": "bluesotel-smart-hotel|Normal|bud",
      "label": "Bluesotel SMART Hotel · Normal · Budget",
@@ -33723,22 +33915,6 @@
      "label": "Bluesotel SMART Hotel · Normal · Standard · Phi Phi",
      "unit": "THB/pax",
      "value": 7400
-    },
-    {
-     "fx": "THB",
-     "group": "Bluesotel SMART Hotel",
-     "id": "bluesotel-smart-hotel|Normal|hnyA",
-     "label": "Bluesotel SMART Hotel · Normal · Honeymoon · Emerald",
-     "unit": "THB/pax",
-     "value": 8400
-    },
-    {
-     "fx": "THB",
-     "group": "Bluesotel SMART Hotel",
-     "id": "bluesotel-smart-hotel|Normal|hnyC",
-     "label": "Bluesotel SMART Hotel · Normal · Honeymoon · Phi Phi",
-     "unit": "THB/pax",
-     "value": 8500
     },
     {
      "fx": "THB",
@@ -33767,10 +33943,26 @@
     {
      "fx": "THB",
      "group": "Bluesotel SMART Hotel",
+     "id": "bluesotel-smart-hotel|Normal|hnyA",
+     "label": "Bluesotel SMART Hotel · Normal · Honeymoon · Emerald",
+     "unit": "THB/pax",
+     "value": 8300
+    },
+    {
+     "fx": "THB",
+     "group": "Bluesotel SMART Hotel",
+     "id": "bluesotel-smart-hotel|Normal|hnyC",
+     "label": "Bluesotel SMART Hotel · Normal · Honeymoon · Phi Phi",
+     "unit": "THB/pax",
+     "value": 8300
+    },
+    {
+     "fx": "THB",
+     "group": "Bluesotel SMART Hotel",
      "id": "bluesotel-smart-hotel|High|hnyA",
      "label": "Bluesotel SMART Hotel · High · Honeymoon · Emerald",
      "unit": "THB/pax",
-     "value": 8400
+     "value": 12700
     },
     {
      "fx": "THB",
@@ -33778,7 +33970,7 @@
      "id": "bluesotel-smart-hotel|High|hnyC",
      "label": "Bluesotel SMART Hotel · High · Honeymoon · Phi Phi",
      "unit": "THB/pax",
-     "value": 8500
+     "value": 12800
     },
     {
      "fx": "THB",
@@ -33807,22 +33999,6 @@
     {
      "fx": "THB",
      "group": "Krabi Heritage Hotel",
-     "id": "krabi-heritage-hotel|Normal|hnyA",
-     "label": "Krabi Heritage Hotel · Normal · Honeymoon · Emerald",
-     "unit": "THB/pax",
-     "value": 7900
-    },
-    {
-     "fx": "THB",
-     "group": "Krabi Heritage Hotel",
-     "id": "krabi-heritage-hotel|Normal|hnyC",
-     "label": "Krabi Heritage Hotel · Normal · Honeymoon · Phi Phi",
-     "unit": "THB/pax",
-     "value": 7900
-    },
-    {
-     "fx": "THB",
-     "group": "Krabi Heritage Hotel",
      "id": "krabi-heritage-hotel|High|bud",
      "label": "Krabi Heritage Hotel · High · Budget",
      "unit": "THB/pax",
@@ -33847,10 +34023,26 @@
     {
      "fx": "THB",
      "group": "Krabi Heritage Hotel",
+     "id": "krabi-heritage-hotel|Normal|hnyA",
+     "label": "Krabi Heritage Hotel · Normal · Honeymoon · Emerald",
+     "unit": "THB/pax",
+     "value": 7700
+    },
+    {
+     "fx": "THB",
+     "group": "Krabi Heritage Hotel",
+     "id": "krabi-heritage-hotel|Normal|hnyC",
+     "label": "Krabi Heritage Hotel · Normal · Honeymoon · Phi Phi",
+     "unit": "THB/pax",
+     "value": 7700
+    },
+    {
+     "fx": "THB",
+     "group": "Krabi Heritage Hotel",
      "id": "krabi-heritage-hotel|High|hnyA",
      "label": "Krabi Heritage Hotel · High · Honeymoon · Emerald",
      "unit": "THB/pax",
-     "value": 7900
+     "value": 12900
     },
     {
      "fx": "THB",
@@ -33858,7 +34050,7 @@
      "id": "krabi-heritage-hotel|High|hnyC",
      "label": "Krabi Heritage Hotel · High · Honeymoon · Phi Phi",
      "unit": "THB/pax",
-     "value": 7900
+     "value": 12900
     }
    ],
    "tables": [],
@@ -34519,7 +34711,7 @@
      "name": "ARBA_Honeymoon_4D3N_Package_A_11_JAN_2027_30_APRIL_2027_Updated.pdf",
      "file": "contracts/kbv/1a13825d20c-ARBA_Honeymoon_4D3N_Package_A_11_JAN_2027_30_APRIL_2027_Updated.pdf",
      "to": "KTT",
-     "note": "2027 High (11 Jan–30 Apr 2027) — not in Costing yet · compressed (emoji font subset; pages identical)",
+     "note": "2027 High (11 Jan–30 Apr 2027) = Costing High Honeymoon (highest range) · loaded 8 Dec 2026",
      "size": 1429900,
      "at": "2026-10-14T02:02:45Z",
      "by": "ezie"
@@ -34529,7 +34721,7 @@
      "name": "ARBA_Honeymoon_4D3N_Package_B_11_JAN_2027_30_APRIL_2027_Updated.pdf",
      "file": "contracts/kbv/1a13825d20d-ARBA_Honeymoon_4D3N_Package_B_11_JAN_2027_30_APRIL_2027_Updated.pdf",
      "to": "KTT",
-     "note": "2027 High (11 Jan–30 Apr 2027) — not in Costing yet · compressed (emoji font subset; pages identical)",
+     "note": "2027 High (11 Jan–30 Apr 2027) — Honeymoon Pkg B (Hong Island): no costing variant",
      "size": 1422441,
      "at": "2026-10-14T02:02:45Z",
      "by": "ezie"
@@ -34539,7 +34731,7 @@
      "name": "ARBA_Honeymoon_4D3N_Package_C_11_JAN_2027_30_APRIL_2027_Updated.pdf",
      "file": "contracts/kbv/1a13825d20e-ARBA_Honeymoon_4D3N_Package_C_11_JAN_2027_30_APRIL_2027_Updated.pdf",
      "to": "KTT",
-     "note": "2027 High (11 Jan–30 Apr 2027) — not in Costing yet · compressed (emoji font subset; pages identical)",
+     "note": "2027 High (11 Jan–30 Apr 2027) = Costing High Honeymoon (highest range) · loaded 8 Dec 2026",
      "size": 1446312,
      "at": "2026-10-14T02:02:45Z",
      "by": "ezie"
