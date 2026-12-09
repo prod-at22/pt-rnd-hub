@@ -29180,7 +29180,7 @@
    "nights": 5,
    "po": "fyka",
    "source": "hub",
-   "note": "Kos = Tourdechina CR 3W 7D5N (Oct 2025 – Dec 2026, TO Contract Rate): tour fare RMB 6,800 / 4,900 / 4,250 / 3,300 (2–3 / 4–5 / 6–9 / 10–14 pax; 15–30 = kadar 10–14) × FX live; tipping RMB30 × 6 hari (PO 10 Oct 2026; CR tulis 7 hari). CWB 100 %, CNB 80 % tour fare (CR). Costing 2–30 pax; harga 15–30 ikut pola 4W (−RM100 setiap band, PO 14 Oct 2026).",
+   "note": "Kos ikut tarikh perjalanan: (1) sehingga 31 Mac 2027 = pakej 'Yunnan 3 Wilayah 6D5N' (Tourdechina CR 3W 7D5N Oct 2025 - Dec 2026: RMB 6,800 / 4,900 / 4,250 / 3,300 untuk 2-3 / 4-5 / 6-9 / 10+ pax). (2) Mulai 1 Apr 2027 hingga Mac 2028 = pakej 'Yunnan 3 Wilayah 6D5N (Apr 2027 - Mar 2028)' (Tourdechina CR 2027-28: RMB 6,800 / 4,700 / 4,400 / 3,800 / 3,650 / 3,080 / 2,950 / 2,860 / 2,720 untuk 2-3 / 4-5 / 6-7 / 8-9 / 10-14 / 15-19 / 20-24 / 25-29 / 30+ pax; PO 9 Dec 2026). Kedua-dua × FX live; tipping RMB30 × 6 hari. CWB 100 %, CNB 80 % tour fare. Harga jual sama untuk kedua-dua pakej.",
    "fx": [
     {
      "id": "MYR",
@@ -29237,6 +29237,78 @@
      "fx": "RMB",
      "unit": "RMB/pax/hari",
      "group": "Tipping"
+    },
+    {
+     "fx": "RMB",
+     "group": "Tourdechina CR 7D5N (Apr 2027 - Mar 2028)",
+     "id": "g2",
+     "label": "2027-28 tour fare 2-3 pax",
+     "unit": "RMB/pax",
+     "value": 6800
+    },
+    {
+     "fx": "RMB",
+     "group": "Tourdechina CR 7D5N (Apr 2027 - Mar 2028)",
+     "id": "g4",
+     "label": "2027-28 tour fare 4-5 pax",
+     "unit": "RMB/pax",
+     "value": 4700
+    },
+    {
+     "fx": "RMB",
+     "group": "Tourdechina CR 7D5N (Apr 2027 - Mar 2028)",
+     "id": "g6",
+     "label": "2027-28 tour fare 6-7 pax",
+     "unit": "RMB/pax",
+     "value": 4400
+    },
+    {
+     "fx": "RMB",
+     "group": "Tourdechina CR 7D5N (Apr 2027 - Mar 2028)",
+     "id": "g8",
+     "label": "2027-28 tour fare 8-9 pax",
+     "unit": "RMB/pax",
+     "value": 3800
+    },
+    {
+     "fx": "RMB",
+     "group": "Tourdechina CR 7D5N (Apr 2027 - Mar 2028)",
+     "id": "g10",
+     "label": "2027-28 tour fare 10-14 pax",
+     "unit": "RMB/pax",
+     "value": 3650
+    },
+    {
+     "fx": "RMB",
+     "group": "Tourdechina CR 7D5N (Apr 2027 - Mar 2028)",
+     "id": "g15",
+     "label": "2027-28 tour fare 15-19 pax",
+     "unit": "RMB/pax",
+     "value": 3080
+    },
+    {
+     "fx": "RMB",
+     "group": "Tourdechina CR 7D5N (Apr 2027 - Mar 2028)",
+     "id": "g20",
+     "label": "2027-28 tour fare 20-24 pax",
+     "unit": "RMB/pax",
+     "value": 2950
+    },
+    {
+     "fx": "RMB",
+     "group": "Tourdechina CR 7D5N (Apr 2027 - Mar 2028)",
+     "id": "g25",
+     "label": "2027-28 tour fare 25-29 pax",
+     "unit": "RMB/pax",
+     "value": 2860
+    },
+    {
+     "fx": "RMB",
+     "group": "Tourdechina CR 7D5N (Apr 2027 - Mar 2028)",
+     "id": "g30",
+     "label": "2027-28 tour fare 30+ pax",
+     "unit": "RMB/pax",
+     "value": 2720
     }
    ],
    "tables": [],
@@ -29263,6 +29335,29 @@
        "expr": "R.tip*6*pax"
       }
      ]
+    },
+    {
+     "components": [
+      {
+       "expr": "band(pax,[3,R.g2],[5,R.g4],[7,R.g6],[9,R.g8],[14,R.g10],[19,R.g15],[24,R.g20],[29,R.g25],[999,R.g30])*pax",
+       "key": "fare",
+       "label": "Tour fare (Tourdechina 2027-28)",
+       "per": "group"
+      },
+      {
+       "expr": "R.tip*6*pax",
+       "key": "tipping",
+       "label": "Tipping x 6 hari",
+       "per": "group"
+      }
+     ],
+     "hotel": "4-Star (Kunming / Dali / Lijiang) - LAN YEE / YunJin Novotel, Days Hotel by Wyndham, Kyriad or similar",
+     "id": "TOURDECHINA27",
+     "label": "Tourdechina 2027-28",
+     "notes": "Tourdechina CR 7D5N Jan 2027 - Mar 2028 (PO 9 Dec 2026: use from 1 Apr 2027 for GT + PT; Drive 'GT KMGDL TOURDECHINA Kunming-Dali-Lijiang 7D5N (Apr 2027-Mar 2028).doc'). 10 halal meals at RMB50, 4* hotels + breakfast, first entrances, English guide, bullet train 2nd class KMG-Dali & Lijiang-KMG. Luggage van only for GT 10+ (not FIT under 10). S/SUPP RMB580. Peak +RMB400 arrivals 10 Jul-20 Aug. Extra Kunming night +RMB200 + 1 day tips. CWB 100%, CNB 80%. Tipping RMB30 x 6 days.",
+     "paxMax": 30,
+     "paxMin": 2,
+     "supplier": "TO TOURDECHINA - Yunnan 3 Wilayah 7D5N (Apr 2027 - Mar 2028 CR)"
     }
    ],
    "packages": [
@@ -29391,6 +29486,133 @@
        "type": "flat",
        "value": 0
       }
+     }
+    },
+    {
+     "assign": [
+      {
+       "from": 2,
+       "to": 30,
+       "variant": "TOURDECHINA27"
+      }
+     ],
+     "catalog": null,
+     "id": "tourdechina-2027",
+     "label": "Yunnan 3 Wilayah 6D5N (Apr 2027 - Mar 2028)",
+     "pricing": {
+      "adult": {
+       "10": 3197,
+       "11": 3197,
+       "12": 3197,
+       "13": 3197,
+       "14": 3197,
+       "15": 3097,
+       "16": 3097,
+       "17": 3097,
+       "18": 3097,
+       "19": 3097,
+       "2": 4997,
+       "20": 3097,
+       "21": 2997,
+       "22": 2997,
+       "23": 2997,
+       "24": 2997,
+       "25": 2997,
+       "26": 2897,
+       "27": 2897,
+       "28": 2897,
+       "29": 2897,
+       "3": 4997,
+       "30": 2897,
+       "4": 4097,
+       "5": 4097,
+       "6": 3697,
+       "7": 3697,
+       "8": 3697,
+       "9": 3697
+      },
+      "cnb": {
+       "10": 2797,
+       "11": 2797,
+       "12": 2797,
+       "13": 2797,
+       "14": 2797,
+       "15": 2697,
+       "16": 2697,
+       "17": 2697,
+       "18": 2697,
+       "19": 2697,
+       "2": 4597,
+       "20": 2697,
+       "21": 2597,
+       "22": 2597,
+       "23": 2597,
+       "24": 2597,
+       "25": 2597,
+       "26": 2497,
+       "27": 2497,
+       "28": 2497,
+       "29": 2497,
+       "3": 4597,
+       "30": 2497,
+       "4": 3697,
+       "5": 3697,
+       "6": 3297,
+       "7": 3297,
+       "8": 3297,
+       "9": 3297
+      },
+      "cwb": {
+       "10": 2997,
+       "11": 2997,
+       "12": 2997,
+       "13": 2997,
+       "14": 2997,
+       "15": 2897,
+       "16": 2897,
+       "17": 2897,
+       "18": 2897,
+       "19": 2897,
+       "2": 4797,
+       "20": 2897,
+       "21": 2797,
+       "22": 2797,
+       "23": 2797,
+       "24": 2797,
+       "25": 2797,
+       "26": 2697,
+       "27": 2697,
+       "28": 2697,
+       "29": 2697,
+       "3": 4797,
+       "30": 2697,
+       "4": 3897,
+       "5": 3897,
+       "6": 3497,
+       "7": 3497,
+       "8": 3497,
+       "9": 3497
+      },
+      "infant": 0
+     },
+     "rules": {
+      "cnbCost": {
+       "on": [
+        "fare"
+       ],
+       "type": "pct",
+       "value": 0.8
+      },
+      "cwbCost": {
+       "type": "pct",
+       "value": 1
+      },
+      "discountTier2": 200,
+      "infantCost": {
+       "type": "flat",
+       "value": 0
+      },
+      "tierUpgrade": 0
      }
     }
    ],
