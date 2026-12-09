@@ -32576,7 +32576,7 @@
    "nights": 3,
    "po": "noora",
    "source": "hub",
-   "note": "Cost = selected hotel's KTT rate (THB) × FX, flat per pax. Basic (bud) = KTT Package B (4 Islands + Hong Island); Standard·Emerald (stdA) = Package A; Standard·Phi Phi (stdC) = Package C; Honeymoon·Emerald (hnyA) = Honeymoon Package A; Honeymoon·Phi Phi (hnyC) = Honeymoon Package C (Honeymoon Package B / Hong Island is not used by any Krabi package — not costed). KTT CR 2027 (loaded 8 Dec 2026): Normal = Low Season 1 May–31 Oct 2027; High = High Season at the HIGHEST rate across 11 Jan–30 Apr 2027 (Honeymoon also checked vs 1 Nov–20 Dec 2027, all lower or equal). Lower HS rates not used: Silver Orchid & Apasari from 1 Mar; Blue Tara, Aonang Buri, Bluesotel Krabi, Bluesotel SMART, Krabi Heritage from 21 Mar; Honeymoon Nov–Dec 2027 is cheaper for several hotels. Krabi Chada & Chada Thai Village HS valid only from 21 Jan 2027 (11–20 Jan: ask KTT). PEAK SEASON 21 Dec–10 Jan every year (Christmas/New Year, per KTT): most hotels fully booked and rates above High Season — package NOT promoted; quote case by case only, with a fresh rate and room availability from KTT (no Peak rate in this costing; do not use High for Peak dates). Standard A/B/C has no Nov–Dec 2027 CR yet. Halal hotels per CR: Andaman Pearl, Aonang Silver Orchid, Aonang Princeville. Ananta Burin removed (not in 2027 CR). Hotel tier adds the catalog upgrade (4★ RM250/pax; Honeymoon RM450/couple). Day 3 Phi Phi sells +RM100/pax (catalog). Costing 2–10 pax (= catalog).",
+   "note": "Cost = selected hotel's KTT rate (THB) × FX, flat per pax. Basic (bud) = KTT Package B (4 Islands + Hong Island); Standard·Emerald (stdA) = Package A; Standard·Phi Phi (stdC) = Package C; Honeymoon·Emerald (hnyA) = Honeymoon Package A; Honeymoon·Phi Phi (hnyC) = Honeymoon Package C (Honeymoon Package B / Hong Island is not used by any Krabi package — not costed). HONEYMOON DINNERS: KTT Honeymoon CR includes the Day 1 candlelight dinner only; ARBA adds dinners on Day 2 & 3 (roundtrip Tuk Tuk from hotel + local restaurant) at THB 700/pax/day = THB 1,400/pax, costed in both Honeymoon variants (rate 'hny-dinner'). KTT CR 2027 (loaded 8 Dec 2026): Normal = Low Season 1 May–31 Oct 2027; High = High Season at the HIGHEST rate across 11 Jan–30 Apr 2027 (Honeymoon also checked vs 1 Nov–20 Dec 2027, all lower or equal). Lower HS rates not used: Silver Orchid & Apasari from 1 Mar; Blue Tara, Aonang Buri, Bluesotel Krabi, Bluesotel SMART, Krabi Heritage from 21 Mar; Honeymoon Nov–Dec 2027 is cheaper for several hotels. Krabi Chada & Chada Thai Village HS valid only from 21 Jan 2027 (11–20 Jan: ask KTT). PEAK SEASON 21 Dec–10 Jan every year (Christmas/New Year, per KTT): most hotels fully booked and rates above High Season — package NOT promoted; quote case by case only, with a fresh rate and room availability from KTT (no Peak rate in this costing; do not use High for Peak dates). Standard A/B/C has no Nov–Dec 2027 CR yet. Halal hotels per CR: Andaman Pearl, Aonang Silver Orchid, Aonang Princeville. Ananta Burin removed (not in 2027 CR). Hotel tier adds the catalog upgrade (4★ RM250/pax; Honeymoon RM450/couple). Day 3 Phi Phi sells +RM100/pax (catalog). Costing 2–10 pax (= catalog).",
    "options": [
     {
      "id": "hotel",
@@ -34051,6 +34051,14 @@
      "label": "Krabi Heritage Hotel · High · Honeymoon · Phi Phi",
      "unit": "THB/pax",
      "value": 12900
+    },
+    {
+     "fx": "THB",
+     "group": "Honeymoon add-in",
+     "id": "hny-dinner",
+     "label": "Honeymoon dinner Day 2 & 3 (Tuk Tuk roundtrip + local restaurant)",
+     "unit": "THB/pax/day",
+     "value": 700
     }
    ],
    "tables": [],
@@ -34121,6 +34129,12 @@
        "label": "KTT package (hotel + tours)",
        "per": "pax",
        "expr": "R[O.hotel+'|'+O.season+'|hnyA']"
+      },
+      {
+       "expr": "R['hny-dinner']*2",
+       "key": "hny-dinners",
+       "label": "Dinner Day 2 & 3 (Tuk Tuk + local restaurant) THB 700 × 2",
+       "per": "pax"
       }
      ]
     },
@@ -34138,6 +34152,12 @@
        "label": "KTT package (hotel + tours)",
        "per": "pax",
        "expr": "R[O.hotel+'|'+O.season+'|hnyC']"
+      },
+      {
+       "expr": "R['hny-dinner']*2",
+       "key": "hny-dinners",
+       "label": "Dinner Day 2 & 3 (Tuk Tuk + local restaurant) THB 700 × 2",
+       "per": "pax"
       }
      ],
      "sellingUpgrade": 100
