@@ -171355,6 +171355,28 @@
      "label": "Beijing › PO"
     }
    ]
+  },
+  {
+   "v": 141,
+   "at": "2026-12-10T03:43:58.113Z",
+   "by": "noora",
+   "note": "Published 1 change",
+   "changes": [
+    {
+     "path": [
+      "destinations",
+      "KKK",
+      "packages",
+      "bahrun-hny-4d",
+      "pricing",
+      "adult",
+      "2"
+     ],
+     "from": 1588.5,
+     "to": 1586.5,
+     "label": "KK Kundasang › KK Kundasang Honeymoon 4D3N › Adult catalog › @2 pax"
+    }
+   ]
   }
  ]
 }

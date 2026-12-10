@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "version": 140,
- "updatedAt": "2026-12-08T02:56:03.489Z",
- "updatedBy": "husni",
+ "version": 141,
+ "updatedAt": "2026-12-10T03:43:58.113Z",
+ "updatedBy": "noora",
  "settings": {
   "marginWarnPct": 0.15,
   "marginDangerPct": 0.05,
@@ -36470,7 +36470,7 @@
      ],
      "pricing": {
       "adult": {
-       "2": 1588.5
+       "2": 1586.5
       },
       "cwb": {},
       "cnb": {},
