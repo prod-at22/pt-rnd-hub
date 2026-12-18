@@ -12038,10 +12038,10 @@
      "id": "dps-k016",
      "category": "Add on Dinner & Room Decoration",
      "label": "Romantic Dinner at Bale Udang",
-     "per": "",
-     "cost": null,
-     "selling": null,
-     "notes": null,
+     "per": "couple",
+     "cost": 102.82,
+     "selling": 150,
+     "notes": "Cost from the R&D sheet (IDR × 0.0002285), same as the Standard row (PO 18 Dec 2026). Included in the HNY Standard package; catalog shows 'Included'.",
      "includes": "Simple table decoration at Main Dining Area for couple; 3 course Menu includes Appetizer, 2x Main Course, Cake & 2 Drinks",
      "price_lines": [
       "Included"
