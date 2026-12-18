@@ -11822,13 +11822,13 @@
      "label": "Banana Boat at Nusa Dua",
      "per": "pax",
      "cost": 80,
-     "selling": 67,
-     "notes": "Cost: 350,000 IDR × 0.00022708 (17 Dec 2026), rounded up. Min 2 pax, 15 min. Catalog price is below cost.",
+     "selling": 90,
+     "notes": "Cost: 350,000 IDR × 0.00022708 (17 Dec 2026), rounded up. Min 2 pax, 15 min. Price RM67 → RM90 (PO, 18 Dec 2026).",
      "includes": "Watersport Activity Insurance + 1 Time Ride",
      "excludes": "Meals, Other Activities, Personal Expenses",
      "duration": "1 hour",
      "price_lines": [
-      "RM67/pax"
+      "RM90/pax"
      ],
      "catalogs": {
       "bali-honeymoon-premium": 5,
@@ -11842,13 +11842,13 @@
      "label": "Jet Ski Ride at Nusa Dua",
      "per": "pax",
      "cost": 159,
-     "selling": 157,
-     "notes": "Cost: 700,000 IDR × 0.00022708 (17 Dec 2026), rounded up. With instructor, 15 min. Catalog price is below cost.",
+     "selling": 169,
+     "notes": "Cost: 700,000 IDR × 0.00022708 (17 Dec 2026), rounded up. With instructor, 15 min. Price RM157 → RM169 (PO, 18 Dec 2026).",
      "includes": "Watersport Activity Insurance + 1 Time Ride",
      "excludes": "Other Activities or Personal Expenses",
      "duration": "1-2 hours",
      "price_lines": [
-      "RM157/pax"
+      "RM169/pax"
      ],
      "catalogs": {
       "bali-honeymoon-premium": 6,
@@ -11922,13 +11922,13 @@
      "label": "Fly Board at Nusa Dua",
      "per": "pax",
      "cost": 341,
-     "selling": 327,
-     "notes": "Cost: 1,500,000 IDR × 0.00022708 (17 Dec 2026), rounded up. 15 min. Catalog price is below cost.",
+     "selling": 361,
+     "notes": "Cost: 1,500,000 IDR × 0.00022708 (17 Dec 2026), rounded up. 15 min. Price RM327 → RM361 (PO, 18 Dec 2026).",
      "includes": "Activity Insurance + 15 Minutes Ride",
      "excludes": "Other activities & Personal expenses",
      "duration": "15 minutes Ride",
      "price_lines": [
-      "RM327/pax"
+      "RM361/pax"
      ],
      "catalogs": {
       "bali-honeymoon-premium": 10,
@@ -11962,13 +11962,13 @@
      "label": "Snorkeling at Nusa Dua",
      "per": "pax",
      "cost": 171,
-     "selling": 157,
-     "notes": "Cost: 750,000 IDR × 0.00022708 (17 Dec 2026), rounded up. Min 2 pax; supplier duration 30 min. Catalog price is below cost.",
+     "selling": 181,
+     "notes": "Cost: 750,000 IDR × 0.00022708 (17 Dec 2026), rounded up. Min 2 pax; supplier duration 30 min. Price RM157 → RM181 (PO, 18 Dec 2026).",
      "includes": "Activity Insurance + 1 hour Ride",
      "excludes": "Other activities & Personal expenses",
      "duration": "1 hour Activity",
      "price_lines": [
-      "RM157/pax"
+      "RM181/pax"
      ],
      "catalogs": {
       "bali-honeymoon-premium": 12,
